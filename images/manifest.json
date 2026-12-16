@@ -2,11 +2,10 @@
   "terrasse": {
     "widths": [
       640,
-      960,
-      1280
+      960
     ],
-    "width": 1280,
-    "height": 1700
+    "width": 960,
+    "height": 1275
   },
   "bar": {
     "widths": [

@@ -48,17 +48,15 @@ for (const page of pages) {
       }
     }
   }
-  const css = [...html.matchAll(/href="(css\/[^"]+)"/g)].map((match) => match[1]);
-  for (const file of css) {
-    const text = readFileSync(path.join(root, file), 'utf8');
-    for (const asset of text.matchAll(/url\("(\.\.\/[^"]+)"\)/g)) {
-      const relative = path.normalize(path.join(path.dirname(file), asset[1]));
-      try {
-        readFileSync(path.join(root, relative));
-      } catch {
-        errors.push(`${file}: police manquante ${relative}`);
-      }
-    }
+}
+
+const stylesheet = readFileSync(path.join(root, 'css/site.css'), 'utf8');
+for (const asset of stylesheet.matchAll(/url\((['"])(\.\.\/[^'"]+)\1\)/g)) {
+  const relative = path.normalize(path.join('css', asset[2]));
+  try {
+    readFileSync(path.join(root, relative));
+  } catch {
+    errors.push(`css/site.css : police manquante ${relative}`);
   }
 }
 

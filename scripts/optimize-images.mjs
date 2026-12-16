@@ -8,7 +8,7 @@ const iconDir = path.join(root, 'icons');
 
 /** Crops are fractions removed from each edge before resizing. */
 const jobs = [
-  { file: 'terrasse.jpeg', name: 'terrasse', widths: [640, 960, 1280, 1600] },
+  { file: 'terrasse.jpeg', name: 'terrasse', widths: [640, 960] },
   { file: 'bar.jpg', name: 'bar', widths: [640, 960, 1280] },
   { file: 'brassin.jpg', name: 'brassin', widths: [640, 960, 1280] },
   { file: 'houblon.jpg', name: 'houblon', widths: [480, 640] },

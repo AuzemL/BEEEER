@@ -24,7 +24,7 @@ const pages = [
     title: 'Auzem’Beers & Sons — Brasserie à Taller',
     description:
       'Bières artisanales brassées par Éric Auzémery à Taller, dans les Landes. Dégustation le premier vendredi du mois, de 18 h à 21 h.',
-    image: 'images/terrasse-1280.jpg',
+    image: 'images/terrasse-960.jpg',
     canonical: `${site}/`,
     robots: 'index,follow',
     schema: true,
@@ -56,7 +56,7 @@ const pages = [
     title: 'Contact — Auzem’Beers & Sons',
     description:
       'Adresse de la brasserie à Taller, e-mail et Instagram. Aucun numéro de téléphone n’est publié pour le moment.',
-    image: 'images/terrasse-1280.jpg',
+    image: 'images/terrasse-960.jpg',
   },
   {
     file: 'FAQ.html',
@@ -228,7 +228,7 @@ function schemaBlock() {
     description:
       'Brasserie artisanale d’Éric Auzémery à Taller, dans les Landes. Dégustation le premier vendredi du mois, de 18 h à 21 h.',
     url: `${site}/`,
-    image: `${site}/images/terrasse-1280.jpg`,
+    image: `${site}/images/terrasse-960.jpg`,
     address: {
       '@type': 'PostalAddress',
       streetAddress: '551 Route de Cap de Lelane',
@@ -243,7 +243,7 @@ function schemaBlock() {
   return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
 }
 
-function documentFor(page, body) {
+function documentFor(page, body, css) {
   const canonical = page.canonical || `${site}/${page.file}`;
   const robots = page.robots || 'index,follow';
   const image = `${site}/${page.image}`;
@@ -273,9 +273,7 @@ function documentFor(page, body) {
   <link rel="icon" href="icons/favicon-16.png" type="image/png" sizes="16x16">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/site.css">
+  <style>${css}</style>
   <script>document.documentElement.classList.add("js")</script>
   ${page.schema ? schemaBlock() : ''}
 </head>
@@ -345,10 +343,14 @@ async function emit(relative, contents) {
 }
 
 const prettierOptions = { parser: 'html', printWidth: 100, singleQuote: true };
+const css = (await readFile(path.join(root, 'src/css/site.css'), 'utf8')).replaceAll(
+  '../fonts/',
+  'fonts/',
+);
 
 for (const page of pages) {
   const raw = await readFile(path.join(root, 'src/content', page.file), 'utf8');
-  const html = documentFor(page, expand(raw.trim()));
+  const html = documentFor(page, expand(raw.trim()), css);
   const formatted = await prettier.format(html, prettierOptions);
   await emit(page.file, formatted);
 }
