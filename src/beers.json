@@ -1,0 +1,92 @@
+[
+  {
+    "id": "citrik",
+    "name": "Citri’K",
+    "style": "Kveik IPA",
+    "abv": "5,5 % vol.",
+    "volume": "33 cl sur la bouteille photographiée",
+    "summary": "IPA fruitée aux agrumes, à l’amertume équilibrée.",
+    "notes": "Une Kveik IPA au profil fruité, portée par les notes d’agrumes. Son amertume équilibrée accompagne ce caractère frais et expressif.",
+    "image": "citrik",
+    "alt": "Bouteilles de Citri’K et un verre de bière blonde. L’étiquette indique 33 cl et 5,5 % vol.",
+    "placeholder": "Accord mets et numéro du brassin en cours : pas encore publiés par le brasseur."
+  },
+  {
+    "id": "carmes-derik",
+    "name": "Carmes Deri’k",
+    "style": "Triple, d’après l’étiquette photographiée",
+    "abv": "7,4 % vol.",
+    "summary": "Notes de fruits secs et d’épices douces.",
+    "notes": "Des notes de fruits secs et d’épices douces dessinent le profil. Le degré indiqué ici est celui déjà publié sur le site ; faites-le confirmer pour le brassin du moment.",
+    "image": "carmes-derik",
+    "alt": "Bouteille de Carmes Deri’k à l’étiquette jaune, à côté d’un gobelet aux armes de la brasserie.",
+    "placeholder": "Accord mets et numéro du brassin en cours : pas encore publiés par le brasseur."
+  },
+  {
+    "id": "chti-landais",
+    "name": "Ch’ti Landais",
+    "style": null,
+    "abv": null,
+    "summary": "Deux photos sont au catalogue. Le profil du brassin en cours est à confirmer avec Éric.",
+    "notes": "L’étiquette archivée, lot #20, indique 33 cl et 5,8 % vol. Elle a été brassée le 18 octobre 2020 et embouteillée le 17 novembre 2020, avec une DLUO au 17 novembre 2022. Ces mentions décrivent cette étiquette, pas le brassin actuel.",
+    "image": "chti-etiquette",
+    "alt": "Étiquette Ch’ti Landais indiquant 33 cl et 5,8 % vol.",
+    "extra": [{ "image": "chti-landais", "alt": "Autre photo de Ch’ti Landais." }],
+    "placeholder": "Style, dégustation et numéro du brassin en cours : à compléter par le brasseur."
+  },
+  {
+    "id": "harvest-sauvage",
+    "name": "Harvest sauvage",
+    "style": "Bière ambrée, d’après l’étiquette photographiée",
+    "abv": "5,8 % vol. sur l’étiquette photographiée",
+    "summary": "La bouteille photographiée se présente comme une ambrée, à boire fraîche entre 6 et 8 °C.",
+    "notes": "Ces indications sont lues sur la photo du dépôt. Le brasseur confirme le profil et la disponibilité du brassin en cours.",
+    "image": "harvest-sauvage",
+    "alt": "Bouteille Harvest sauvage et un verre de bière ambrée, devant le matériel de la brasserie.",
+    "placeholder": "Accord mets et numéro du brassin en cours : pas encore publiés par le brasseur."
+  },
+  {
+    "id": "lou-bruc",
+    "name": "Lou Bruc",
+    "style": null,
+    "abv": null,
+    "summary": "Découvrez cette référence avec Éric : la recette et le degré du brassin en cours ne sont pas publiés ici.",
+    "notes": "La photo montre la bouteille à bouchon mécanique étiquetée Lou Bruc.",
+    "image": "lou-bruc",
+    "alt": "Bouteille à bouchon mécanique étiquetée Lou Bruc, dans la brasserie.",
+    "placeholder": "Style, degré, accord mets et numéro de brassin : à compléter par le brasseur."
+  },
+  {
+    "id": "porterik",
+    "name": "Porterik",
+    "style": null,
+    "abv": null,
+    "summary": "Profil, format et disponibilité sont à préciser avec le brasseur.",
+    "notes": "La photo montre la bouteille et un verre de bière très brune.",
+    "image": "porterik",
+    "alt": "Bouteille de Porterik et un verre de bière très brune.",
+    "placeholder": "Style, degré, accord mets et numéro de brassin : à compléter par le brasseur."
+  },
+  {
+    "id": "spicy-machine",
+    "name": "Spicy Machine",
+    "style": "Stout au piment",
+    "abv": "9,9 % vol.",
+    "summary": "Notes de cacao et piment d’Espelette.",
+    "notes": "Un stout qui associe le cacao au piment d’Espelette. Aucune photo de la bouteille n’est encore au catalogue : l’image de houblon du site n’est pas cette bière.",
+    "image": null,
+    "alt": null,
+    "placeholder": "Photo de la bouteille, accord mets et numéro de brassin : à fournir par le brasseur."
+  },
+  {
+    "id": "whitik",
+    "name": "Whiti’k",
+    "style": "Blanche",
+    "abv": "6,9 % vol.",
+    "summary": "La bière blanche de la gamme. Les arômes détaillés restent à préciser avec Éric.",
+    "notes": "Aucune photo de la bouteille n’est encore au catalogue. Les photos de brassage ne montrent pas Whiti’k.",
+    "image": null,
+    "alt": null,
+    "placeholder": "Photo de la bouteille, notes de dégustation, accord mets et numéro de brassin : à compléter par le brasseur."
+  }
+]

@@ -1,0 +1,146 @@
+<main id="main">
+  <section class="page-head wrap">
+    <p class="eyebrow">En direct avec la brasserie</p>
+    <h1>Parlons de votre prochain brassin.</h1>
+    <p class="intro">
+      Le formulaire envoie une demande par e-mail. Ce n’est pas une commande confirmée, et aucun
+      paiement n’est demandé ici.
+    </p>
+  </section>
+  <section class="wrap section narrow" aria-labelledby="form-titre">
+    <h2 id="form-titre">Envoyer une demande</h2>
+    <p>Tarif des bières&nbsp;: 3,50&nbsp;€ l’unité ou 15&nbsp;€ le pack de six.</p>
+    <p class="note">
+      La brasserie confirmera les disponibilités, les conditions et le retrait par e-mail. Ne
+      saisissez pas de données bancaires.
+    </p>
+    <p class="muted">Les champs marqués d’un astérisque sont obligatoires.</p>
+    <form
+      class="enquiry-form"
+      action="https://formsubmit.co/auzemerylucas@gmail.com"
+      method="post"
+      accept-charset="UTF-8"
+      aria-describedby="data-notice"
+    >
+      <input type="hidden" name="_subject" value="Nouvelle demande — Auzem’Beers &amp; Sons" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_next" value="https://auzeml.github.io/BEEEER/merci.html" />
+      <div class="hp" aria-hidden="true">
+        <label for="company">Société</label>
+        <input id="company" name="_honey" type="text" tabindex="-1" autocomplete="off" />
+      </div>
+      <fieldset>
+        <legend>Vos coordonnées</legend>
+        <label for="customer-name">Nom complet *</label>
+        <input
+          id="customer-name"
+          name="name"
+          type="text"
+          autocomplete="name"
+          required
+          maxlength="120"
+        />
+        <div class="fields">
+          <div>
+            <label for="customer-email">Adresse e-mail *</label>
+            <input
+              id="customer-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              maxlength="254"
+            />
+          </div>
+          <div>
+            <label for="customer-phone">Téléphone, facultatif</label>
+            <input
+              id="customer-phone"
+              name="telephone"
+              type="tel"
+              autocomplete="tel"
+              maxlength="40"
+            />
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Votre demande</legend>
+        <label for="request">Bière ou service *</label>
+        <select id="request" name="produit_ou_service" required>
+          <!-- beer-options -->
+        </select>
+        <div class="fields">
+          <div>
+            <label for="format">Format *</label>
+            <select id="format" name="format" required>
+              <option value="">Choisir un format</option>
+              <option value="Unité — 3,50 EUR">À l’unité — 3,50&nbsp;€</option>
+              <option value="Pack de six — 15 EUR">Pack de six — 15&nbsp;€</option>
+              <option value="Service ou demande à préciser">Service ou autre demande</option>
+            </select>
+          </div>
+          <div>
+            <label for="quantity">Nombre d’unités ou de packs *</label>
+            <input
+              id="quantity"
+              name="quantite"
+              type="number"
+              min="1"
+              max="1000"
+              step="1"
+              value="1"
+              required
+              aria-describedby="quantity-help"
+            />
+          </div>
+        </div>
+        <p id="quantity-help" class="muted">
+          Indiquez le nombre correspondant au format choisi. Pour une location ou plusieurs
+          références, précisez le besoin dans le message.
+        </p>
+        <label for="preferred-date">Date de retrait ou d’événement souhaitée, facultatif</label>
+        <input id="preferred-date" name="date_souhaitee" type="date" />
+        <label for="message">Message *</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="6"
+          maxlength="5000"
+          required
+          placeholder="Quantités par bière, questions, ou détails de l’événement."
+        ></textarea>
+      </fieldset>
+      <p id="data-notice" class="muted">
+        Les informations saisies sont transmises via FormSubmit à auzemerylucas@gmail.com, pour
+        traiter la demande et y répondre. FormSubmit indique conserver les soumissions
+        30&nbsp;jours&nbsp;: ce délai est à vérifier auprès du prestataire.
+        <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer"
+          >Confidentialité du prestataire<span class="sr-only"> (nouvelle fenêtre)</span></a
+        >
+      </p>
+      <label class="acknowledgement">
+        <input
+          id="acknowledge"
+          name="information_transmission"
+          type="checkbox"
+          value="Transmission à la brasserie via FormSubmit comprise"
+          required
+        />
+        <span
+          >J’ai compris que mes informations seront transmises à la brasserie via FormSubmit.
+          *</span
+        >
+      </label>
+      <button class="button" type="submit">Envoyer ma demande</button>
+      <p class="muted">
+        FormSubmit peut afficher une vérification anti-spam avant l’envoi. La réception du message
+        ne confirme pas la commande.
+      </p>
+    </form>
+    <p>
+      Pour préparer votre venue&nbsp;: <a href="service.html">adresse et dégustations</a> ·
+      <a href="contact.html">contact</a>.
+    </p>
+  </section>
+</main>

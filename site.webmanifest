@@ -1,0 +1,22 @@
+{
+  "name": "Auzem’Beers & Sons",
+  "short_name": "Auzem’Beers",
+  "lang": "fr",
+  "start_url": "/BEEEER/",
+  "scope": "/BEEEER/",
+  "display": "browser",
+  "background_color": "#f3efe4",
+  "theme_color": "#1b332b",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

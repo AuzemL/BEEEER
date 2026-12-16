@@ -1,52 +1,221 @@
 <!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>À la brasserie — Auzem’Beers &amp; Sons</title>
-  <meta name="description" content="Dégustations à Taller et location de tireuses pour vos événements. Informations pratiques de la brasserie.">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="home.css?v=4">
-  <script src="site.js?v=4" defer></script>
-  <script src="home.js?v=4" defer></script>
-  <style>
-    .services-map-hero { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); align-items:center; gap:clamp(28px,4vw,64px); }
-    .services-map-hero h1 { font-size:clamp(48px,6.2vw,96px); }
-    .services-map { min-width:0; margin:0; }
-    .services-map-frame { width:100%; aspect-ratio:4/3; min-height:320px; border:2px solid #fff; border-radius:20px; overflow:hidden; background:#e5ddcc; }
-    .services-map iframe { display:block; width:100%; height:100%; border:0; }
-    .services-map figcaption { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px 16px; margin-top:12px; font-size:12px; line-height:1.6; }
-    .services-map figcaption a { white-space:nowrap; }
-    @media(max-width:900px) { .services-map-hero { grid-template-columns:1fr; } .services-map-hero h1 { font-size:clamp(48px,9vw,80px); } .services-map-frame { aspect-ratio:16/10; min-height:300px; } }
-    @media(max-width:480px) { .services-map-frame { aspect-ratio:1; border-radius:12px; } }
-  </style>
-</head>
-<body>
-  <a class="skip" href="#main">Passer au contenu</a>
-  <header><a href="index.html">Accueil</a> · <a href="commandes.html">Commander</a></header>
-  <main id="main">
-    <section class="page-head wrap services-map-hero">
-      <div>
-        <p class="eyebrow">Taller / Landes</p>
-        <h1>On se retrouve<br>à la <em>brasserie.</em></h1>
-        <p class="intro">Dégustations, échanges avec le brasseur et tireuses pour vos événements.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>La brasserie — Auzem’Beers &amp; Sons</title>
+    <meta
+      name="description"
+      content="Dégustations à Taller le premier vendredi du mois, de 18 h à 21 h. Location de tireuse : 80 € le week-end, à confirmer."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#1b332b" />
+    <link rel="canonical" href="https://auzeml.github.io/BEEEER/service.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Auzem’Beers &amp; Sons" />
+    <meta property="og:title" content="La brasserie — Auzem’Beers &amp; Sons" />
+    <meta
+      property="og:description"
+      content="Dégustations à Taller le premier vendredi du mois, de 18 h à 21 h. Location de tireuse : 80 € le week-end, à confirmer."
+    />
+    <meta property="og:url" content="https://auzeml.github.io/BEEEER/service.html" />
+    <meta property="og:image" content="https://auzeml.github.io/BEEEER/images/bar-960.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="La brasserie — Auzem’Beers &amp; Sons" />
+    <meta
+      name="twitter:description"
+      content="Dégustations à Taller le premier vendredi du mois, de 18 h à 21 h. Location de tireuse : 80 € le week-end, à confirmer."
+    />
+    <meta name="twitter:image" content="https://auzeml.github.io/BEEEER/images/bar-960.jpg" />
+    <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="icons/favicon-16.png" type="image/png" sizes="16x16" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Aller au contenu</a>
+    <header class="site-header">
+      <p class="ribbon">Brasserie artisanale · Taller · 18&nbsp;ans et plus</p>
+      <div class="bar wrap">
+        <a class="brand" href="index.html">
+          <picture>
+            <source srcset="images/logo-128.webp" type="image/webp" />
+            <img src="images/logo-128.png" alt="" width="128" height="128" />
+          </picture>
+          <span>Auzem’Beers &amp; Sons</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
+          Menu
+        </button>
+        <nav id="navigation" class="nav-links" aria-label="Navigation principale">
+          <a href="produits.html">Les bières</a
+          ><a href="service.html" aria-current="page">La brasserie</a
+          ><a href="commandes.html">Commander</a><a href="contact.html">Contact</a
+          ><a href="FAQ.html">FAQ</a><a href="Avis.html">Avis</a>
+        </nav>
       </div>
-      <figure class="services-map" aria-label="Localisation de la brasserie">
-        <div class="services-map-frame">
-          <iframe title="Google Maps : brasserie, 551 Route de Cap de Lelane, 40260 Taller" src="https://maps.google.com/maps?q=551%20Route%20de%20Cap%20de%20Lelane%2C%2040260%20Taller%2C%20France&amp;z=15&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </header>
+    <main id="main">
+      <section class="page-head wrap">
+        <p class="eyebrow">Taller · Landes</p>
+        <h1>On se retrouve à la brasserie.</h1>
+        <p class="intro">
+          Dégustations, échange avec le brasseur, et tireuses pour les événements. Les horaires
+          ci-dessous sont la règle publiée&nbsp;: une visite se confirme avant de se déplacer.
+        </p>
+      </section>
+
+      <section class="section wrap split">
+        <picture>
+          <source
+            type="image/avif"
+            srcset="images/bar-640.avif 640w, images/bar-960.avif 960w"
+            sizes="(min-width: 800px) 46vw, 100vw"
+          />
+          <source
+            type="image/webp"
+            srcset="images/bar-640.webp 640w, images/bar-960.webp 960w"
+            sizes="(min-width: 800px) 46vw, 100vw"
+          />
+          <img
+            src="images/bar-960.jpg"
+            alt="Bar en bois de la brasserie, tabourets
+    métalliques et tireuse au fond de la pièce."
+            width="960"
+            height="960"
+            sizes="(min-width: 800px) 46vw, 100vw"
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+        <div>
+          <p class="eyebrow">Les dégustations</p>
+          <h2>Un verre, une conversation.</h2>
+          <!-- Mettre à jour la règle dans src/js/tasting.js si le rythme change. -->
+          <p>
+            <time id="next-tasting">Le premier vendredi du mois, de 18&nbsp;h à 21&nbsp;h.</time>
+          </p>
+          <p id="tasting-countdown" class="countdown" aria-live="polite"></p>
+          <p>
+            <a href="contact.html">551 Route de Cap de Lelane<br />40260 Taller, Landes</a>
+          </p>
+          <p>Éric présente les créations et parle du brassage.</p>
+          <a
+            class="button"
+            href="https://www.instagram.com/ericauzemery/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Confirmer sur Instagram<span class="sr-only"> (nouvelle fenêtre)</span></a
+          >
+          <a class="text-link" href="contact.html">Ou écrire via le site</a>
         </div>
-        <figcaption><span>551 Route de Cap de Lelane · 40260 Taller</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=551%20Route%20de%20Cap%20de%20Lelane%2C%2040260%20Taller%2C%20France" target="_blank" rel="noopener noreferrer">Itinéraire ↗</a><span>Carte interactive fournie par Google Maps.</span></figcaption>
-      </figure>
-    </section>
-    <section class="section wrap split">
-      <img src="Bar.jpg" alt="Espace de la brasserie" loading="lazy">
-      <div><p class="eyebrow">Les dégustations</p><h2>Un verre.<br>Une conversation.</h2><p>Le premier vendredi de chaque mois, de 18 h à 21 h.</p><p>551 Route de Cap de Lelane<br>40260 Taller, Landes.</p><p>Découvrez les créations et échangez avec Éric sur le brassage.</p><a class="button" href="https://www.instagram.com/ericauzemery/" target="_blank" rel="noopener noreferrer">Confirmer une visite ↗</a></div>
-    </section>
-    <section class="section wrap split" id="tireuses">
-      <div><p class="eyebrow">Mariages / Anniversaires / Associations</p><h2>La brasserie<br>s’invite chez vous.</h2><p class="price">80 € <span class="muted">/ week-end</span></p><p>Location offerte à partir de trois fûts achetés. Fûts sur réservation : prévoir dix jours d’avance.</p><p class="muted">Tarif repris de la page existante ; faites confirmer les conditions et la disponibilité avant réservation.</p><a class="button" href="commandes.html">Demander une tireuse ↗</a></div>
-      <img src="Brassin.jpg" alt="Équipement à la brasserie, photographie d’ambiance" loading="lazy">
-    </section>
-  </main>
-  <footer><a href="FAQ.html">FAQ</a> · <a href="produits.html">Les bières</a></footer>
-</body>
+      </section>
+
+      <section class="section wrap" aria-labelledby="venir-titre">
+        <h2 id="venir-titre">Venir à Taller</h2>
+        <div class="map" data-map>
+          <button type="button" class="button button-secondary">Afficher la carte</button>
+          <p class="fine">
+            La carte Google Maps ne se charge que si vous le demandez. Adresse&nbsp;: 551 Route de
+            Cap de Lelane, 40260 Taller.
+            <a
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=551%20Route%20de%20Cap%20de%20Lelane%2C%2040260%20Taller%2C%20France"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Itinéraire<span class="sr-only"> (nouvelle fenêtre)</span></a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="section wrap split" id="tireuses">
+        <div>
+          <p class="eyebrow">Mariages, anniversaires, associations</p>
+          <h2>La brasserie s’invite chez vous.</h2>
+          <p class="price">80&nbsp;€ <span class="muted">le week-end</span></p>
+          <p>
+            Location offerte à partir de trois fûts achetés. Fûts sur réservation&nbsp;: prévoir dix
+            jours d’avance.
+          </p>
+          <p class="note">
+            Tarif repris de la page déjà publiée. Faites confirmer les conditions et la
+            disponibilité avant de réserver.
+          </p>
+          <a class="button" href="commandes.html?demande=Une%20location%20de%20tireuse"
+            >Demander une tireuse</a
+          >
+        </div>
+        <picture>
+          <source
+            type="image/avif"
+            srcset="images/houblon-480.avif 480w, images/houblon-640.avif 640w"
+            sizes="(min-width: 800px) 40vw, 100vw"
+          />
+          <source
+            type="image/webp"
+            srcset="images/houblon-480.webp 480w, images/houblon-640.webp 640w"
+            sizes="(min-width: 800px) 40vw, 100vw"
+          />
+          <img
+            src="images/houblon-640.jpg"
+            alt="Plants de houblon contre un mur jaune
+    et blanc."
+            width="640"
+            height="640"
+            sizes="(min-width: 800px) 40vw, 100vw"
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="index.html">Auzem’Beers &amp; Sons</a>
+          <address>551 Route de Cap de Lelane<br />40260 Taller, Landes</address>
+        </div>
+        <nav class="footer-links" aria-label="Pied de page">
+          <a href="index.html">Accueil</a>
+          <a href="produits.html">Les bières</a><a href="service.html">La brasserie</a
+          ><a href="commandes.html">Commander</a><a href="contact.html">Contact</a
+          ><a href="FAQ.html">FAQ</a><a href="Avis.html">Avis</a>
+          <a href="compte.html">Espace client</a>
+          <a href="mentions.html">Mentions légales</a>
+          <a
+            href="https://www.instagram.com/ericauzemery/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram<span class="sr-only"> (nouvelle fenêtre)</span></a
+          >
+        </nav>
+      </div>
+      <div class="wrap">
+        <p class="legal">
+          © 2026 Auzem’Beers &amp; Sons. L’abus d’alcool est dangereux pour la santé. À consommer
+          avec modération. Vente interdite aux moins de 18&nbsp;ans.
+          <a href="mentions.html">Mentions à faire relire</a>.
+        </p>
+      </div>
+    </footer>
+    <dialog class="age-gate" id="age-gate" aria-labelledby="age-title">
+      <p class="eyebrow">Auzem’Beers &amp; Sons</p>
+      <h2 id="age-title">Vous avez 18&nbsp;ans ou plus&nbsp;?</h2>
+      <p>
+        Ce site présente des bières. En France, la vente d’alcool est interdite aux moins de
+        18&nbsp;ans.
+      </p>
+      <div class="age-actions">
+        <button class="button" type="button" data-age-yes>Oui, j’ai 18&nbsp;ans ou plus</button>
+        <a href="https://www.google.com/">Non, quitter le site</a>
+      </div>
+    </dialog>
+    <script type="module" src="js/site.js"></script>
+  </body>
 </html>

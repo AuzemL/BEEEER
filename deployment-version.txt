@@ -1,5 +1,3 @@
-BEEEER seven-page redesign
-Expected source merge: 23985bb62d588dcef0dd78d590e391f99fecb1dc
-Pages: index.html, produits.html, service.html, commandes.html, FAQ.html, Avis.html, compte.html
-Shared assets: styles.css, site.js
-Diagnostic marker: static-publish-check-1
+BEEEER refonte statique, français, décembre 2026.
+Pages : index, produits, service, commandes, contact, FAQ, Avis, compte, mentions, merci, 404.
+Publication : racine de main, et dist/ si la source Pages est GitHub Actions.

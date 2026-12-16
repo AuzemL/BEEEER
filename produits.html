@@ -1,57 +1,484 @@
 <!doctype html>
 <html lang="fr">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Les bières — Auzem’Beers &amp; Sons</title>
-<meta name="description" content="Découvrez les huit bières présentées au catalogue Auzem’Beers & Sons : 3,50 € l’unité ou 15 € le pack de six.">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="home.css?v=4"><script src="site.js?v=4" defer></script><script src="home.js?v=4" defer></script>
-<style>
-.product-visual{position:relative;isolation:isolate;background:#e5ddcc}.product-visual img{transition:transform .35s ease}.tasting-hint{position:absolute;bottom:14px;left:14px;padding:7px 12px;background:var(--paper);color:var(--ink);font-size:11px;letter-spacing:.07em;pointer-events:none;display:none}.tasting-panel{position:relative;padding:24px;background:var(--ink);color:var(--paper)}.tasting-panel h3{margin:8px 0 15px;color:var(--paper);font-size:28px}.product .tasting-panel p{font-size:14px;line-height:1.65;margin:12px 0}.product .tasting-panel .eyebrow{font-size:10px}.tasting-meta{border-top:1px solid #f2eddf60;padding-top:12px}.product .product-prices{font-size:15px;color:var(--rust);border-top:1px solid var(--line);padding-top:12px}
-@media(hover:hover) and (pointer:fine){.product-visual{overflow:hidden}.tasting-hint{display:block}.tasting-panel{position:absolute;inset:0;overflow:auto;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s ease,transform .25s ease,visibility .25s}.product-visual:not(.dismissed):hover .tasting-panel,.product-visual:not(.dismissed):focus-within .tasting-panel{opacity:1;visibility:visible;transform:translateY(0)}.product-visual:not(.dismissed):hover img,.product-visual:not(.dismissed):focus-within img{transform:scale(1.035)}.product-visual:not(.dismissed):hover .tasting-hint,.product-visual:not(.dismissed):focus-within .tasting-hint{opacity:0}}
-@media(prefers-reduced-motion:reduce){.product-visual img,.tasting-panel{transition:none;transform:none!important}}
-</style>
-<script defer>
-document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.product-visual').forEach(visual=>{visual.addEventListener('keydown',event=>{if(event.key==='Escape'){visual.classList.add('dismissed');event.stopPropagation()}});visual.addEventListener('pointerleave',()=>{if(!visual.contains(document.activeElement))visual.classList.remove('dismissed')});visual.addEventListener('focusout',()=>requestAnimationFrame(()=>{if(!visual.matches(':hover')&&!visual.contains(document.activeElement))visual.classList.remove('dismissed')}));visual.addEventListener('pointerenter',()=>visual.classList.remove('dismissed'));visual.addEventListener('focusin',()=>visual.classList.remove('dismissed'))})});
-</script>
-</head>
-<body>
-<a class="skip" href="#main">Passer au contenu</a>
-<header><a href="index.html">Accueil</a> · <a href="commandes.html">Commander</a></header>
-<main id="main">
-<section class="page-head wrap"><p class="eyebrow">La carte / Auzem’Beers &amp; Sons</p><h1>À chacun<br>son <em>caractère.</em></h1><p class="intro">Huit bières à découvrir en images. Retrouvez les notes disponibles et échangez avec le brasseur pour les détails et disponibilités du moment.</p><p class="note">Toutes nos bières : 3,50 € l’unité · 15 € le pack de six.</p></section>
-<section class="section wrap" aria-label="Les bières"><div class="grid">
-<article class="product">
-<div class="product-visual" tabindex="0" role="group" aria-label="Notes de dégustation de Citri’K" aria-describedby="notes-citrik"><img src="Citrik.jpg" alt="Visuel Citrik" loading="lazy"><span class="tasting-hint" aria-hidden="true">Survoler pour découvrir ↗</span><div class="tasting-panel" id="notes-citrik"><p class="eyebrow">Notes de dégustation</p><h3>Citri’K</h3><p>Une Kveik IPA au profil fruité, portée par les notes d’agrumes. Son amertume équilibrée accompagne ce caractère frais et expressif.</p><p class="tasting-meta">Kveik IPA · 5,5 % vol.<br>Profil : agrumes, fruité, amertume équilibrée.</p></div></div>
-<h2>Citri’K</h2><p>Kveik IPA · 5,5 % vol.</p><p>IPA fruitée aux agrumes, à l’amertume équilibrée.</p><p class="product-prices">3,50 € l’unité · 15 € les six</p><a href="commandes.html">Se renseigner ↗</a>
-</article>
-<article class="product">
-<div class="product-visual" tabindex="0" role="group" aria-label="Notes de dégustation de Carmes Deri’k" aria-describedby="notes-carmes"><img src="Carmes%20Derik.jpeg" alt="Visuel Carmes Deri’k" loading="lazy"><span class="tasting-hint" aria-hidden="true">Survoler pour découvrir ↗</span><div class="tasting-panel" id="notes-carmes"><p class="eyebrow">Notes de dégustation</p><h3>Carmes Deri’k</h3><p>Des notes de fruits secs et d’épices douces dessinent le profil de cette création. Deux familles aromatiques à retrouver au fil de la dégustation.</p><p class="tasting-meta">7,4 % vol.<br>Profil : fruits secs, épices douces.</p></div></div>
-<h2>Carmes Deri’k</h2><p>7,4 % vol.</p><p>Notes de fruits secs et d’épices douces.</p><p class="product-prices">3,50 € l’unité · 15 € les six</p><a href="commandes.html">Se renseigner ↗</a>
-</article>
-<article class="product">
-<div class="product-visual" tabindex="0" role="group" aria-label="Présentation de Ch’ti Landais" aria-describedby="notes-chti"><img src="Ch%27ti%20Landais%20etq.jpeg" alt="Étiquette Ch’ti Landais" loading="lazy"><span class="tasting-hint" aria-hidden="true">Survoler pour découvrir ↗</span><div class="tasting-panel" id="notes-chti"><p class="eyebrow">À découvrir</p><h3>Ch’ti Landais</h3><p>Découvrez cette référence à travers son étiquette et sa photographie. Pour connaître son profil de dégustation et le brassin disponible, échangez avec Éric.</p><p class="tasting-meta">Style, degré d’alcool et notes détaillées : à confirmer avec le brasseur.</p></div></div>
-<h2>Ch’ti Landais</h2><p>Découvrez l’étiquette et la photo de cette référence.</p><p><a href="Ch%27ti%20Landais.jpeg" target="_blank" rel="noopener noreferrer">Voir l’autre photo ↗</a></p><p class="product-prices">3,50 € l’unité · 15 € les six</p><a href="commandes.html">Se renseigner ↗</a>
-</article>
-<article class="product">
-<div class="product-visual" tabindex="0" role="group" aria-label="Présentation de Harvest sauvage" aria-describedby="notes-harvest"><img src="Harvest%20sauvage.jpeg" alt="Visuel Harvest sauvage" loading="lazy"><span class="tasting-hint" aria-hidden="true">Survoler pour découvrir ↗</span><div class="tasting-panel" id="notes-harvest"><p class="eyebrow">À découvrir</p><h3>Harvest sauvage</h3><p>Une autre référence à explorer dans le catalogue de la brasserie. Demandez à Éric de vous présenter ce brassin, ses caractéristiques et ses disponibilités.</p><p class="tasting-meta">Style, degré d’alcool et notes détaillées : à confirmer avec le brasseur.</p></div></div>
-<h2>Harvest sauvage</h2><p>Profil et disponibilités à découvrir auprès du brasseur.</p><p class="product-prices">3,50 € l’unité · 15 € les six</p><a href="commandes.html">Se renseigner ↗</a>
-</article>
-<article class="product">
-<div class="product-visual" tabindex="0" role="group" aria-label="Présentation de Lou Bruc" aria-describedby="notes-loubruc"><img src="Lou%20Bruc.jpeg" alt="Visuel Lou Bruc" loading="lazy"><span class="tasting-hint" aria-hidden="true">Survoler pour découvrir ↗</span><div class="tasting-panel" id="notes-loubruc"><p class="eyebrow">À découvrir</p><h3>Lou Bruc</h3><p>Retrouvez Lou Bruc parmi les références présentées par la brasserie. Le brasseur pourra vous renseigner sur sa recette et vous guider pour la dégustation.</p><p class="tasting-meta">Style, degré d’alcool et notes détaillées : à confirmer avec le brasseur.</p></div></div>
-<h2>Lou Bruc</h2><p>Découvrez cette référence et ses caractéristiques avec Éric.</p><p class="product-prices">3,50 € l’unité · 15 € les six</p><a href="commandes.html">Se renseigner ↗</a>
-</article>
-<article class="product">
-<div class="product-visual" tabindex="0" role="group" aria-label="Présentation de Porterik" aria-describedby="notes-porterik"><img src="Porterik.jpeg" alt="Visuel Porterik" loading="lazy"><span class="tasting-hint" aria-hidden="true">Survoler pour découvrir ↗</span><div class="tasting-panel" id="notes-porterik"><p class="eyebrow">À découvrir</p><h3>Porterik</h3><p>Découvrez Porterik à travers son visuel. Pour en savoir plus sur son profil aromatique, ses formats et sa disponibilité, contactez directement le brasseur.</p><p class="tasting-meta">Style, degré d’alcool et notes détaillées : à confirmer avec le brasseur.</p></div></div>
-<h2>Porterik</h2><p>Profil et formats à préciser avec le brasseur.</p><p class="product-prices">3,50 € l’unité · 15 € les six</p><a href="commandes.html">Se renseigner ↗</a>
-</article>
-<article class="product">
-<div class="product-visual" tabindex="0" role="group" aria-label="Notes de dégustation de Spicy Machine" aria-describedby="notes-spicy"><img src="Houblon.jpg" alt="Houblon — photographie d’ambiance, pas le produit Spicy Machine" loading="lazy"><span class="tasting-hint" aria-hidden="true">Survoler pour découvrir ↗</span><div class="tasting-panel" id="notes-spicy"><p class="eyebrow">Notes de dégustation</p><h3>Spicy Machine</h3><p>Un stout qui associe des notes de cacao au piment d’Espelette. Cette rencontre entre cacao et piment fait toute la singularité de son profil.</p><p class="tasting-meta">Stout au piment · 9,9 % vol.<br>Profil : cacao, piment d’Espelette.</p></div></div>
-<h2>Spicy Machine</h2><p>Stout au piment · 9,9 % vol.</p><p>Notes de cacao et piment d’Espelette.</p><p class="product-prices">3,50 € l’unité · 15 € les six</p><a href="commandes.html">Se renseigner ↗</a>
-</article>
-<article class="product">
-<div class="product-visual" tabindex="0" role="group" aria-label="Présentation de Whiti’k" aria-describedby="notes-whitik"><img src="Brassin.jpg" alt="Photographie de la brasserie — pas le produit Whiti’k" loading="lazy"><span class="tasting-hint" aria-hidden="true">Survoler pour découvrir ↗</span><div class="tasting-panel" id="notes-whitik"><p class="eyebrow">À découvrir</p><h3>Whiti’k</h3><p>La bière blanche de la gamme, à découvrir directement auprès du brasseur. Éric pourra vous présenter ses arômes et vous conseiller pour la dégustation.</p><p class="tasting-meta">Blanche · 6,9 % vol.<br>Notes détaillées : à préciser avec le brasseur.</p></div></div>
-<h2>Whiti’k</h2><p>Blanche · 6,9 % vol.</p><p>Une bière blanche à découvrir auprès du brasseur.</p><p class="product-prices">3,50 € l’unité · 15 € les six</p><a href="commandes.html">Se renseigner ↗</a>
-</article>
-</div><p class="note">Les photographies de houblon et de brassage sont des images d’ambiance pour Spicy Machine et Whiti’k. Les disponibilités ne sont pas synchronisées avec un stock en temps réel. Les caractéristiques des références nouvellement présentées restent à confirmer avec le brasseur.</p></section>
-</main><footer><a href="service.html">Services</a> · <a href="FAQ.html">FAQ</a></footer>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Les bières — Auzem’Beers &amp; Sons</title>
+    <meta
+      name="description"
+      content="Les huit bières d’Auzem’Beers &amp; Sons : 3,50 € l’unité ou 15 € le pack de six. Notes de dégustation et photos du catalogue."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#1b332b" />
+    <link rel="canonical" href="https://auzeml.github.io/BEEEER/produits.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Auzem’Beers &amp; Sons" />
+    <meta property="og:title" content="Les bières — Auzem’Beers &amp; Sons" />
+    <meta
+      property="og:description"
+      content="Les huit bières d’Auzem’Beers &amp; Sons : 3,50 € l’unité ou 15 € le pack de six. Notes de dégustation et photos du catalogue."
+    />
+    <meta property="og:url" content="https://auzeml.github.io/BEEEER/produits.html" />
+    <meta property="og:image" content="https://auzeml.github.io/BEEEER/images/citrik-800.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Les bières — Auzem’Beers &amp; Sons" />
+    <meta
+      name="twitter:description"
+      content="Les huit bières d’Auzem’Beers &amp; Sons : 3,50 € l’unité ou 15 € le pack de six. Notes de dégustation et photos du catalogue."
+    />
+    <meta name="twitter:image" content="https://auzeml.github.io/BEEEER/images/citrik-800.jpg" />
+    <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="icons/favicon-16.png" type="image/png" sizes="16x16" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Aller au contenu</a>
+    <header class="site-header">
+      <p class="ribbon">Brasserie artisanale · Taller · 18&nbsp;ans et plus</p>
+      <div class="bar wrap">
+        <a class="brand" href="index.html">
+          <picture>
+            <source srcset="images/logo-128.webp" type="image/webp" />
+            <img src="images/logo-128.png" alt="" width="128" height="128" />
+          </picture>
+          <span>Auzem’Beers &amp; Sons</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
+          Menu
+        </button>
+        <nav id="navigation" class="nav-links" aria-label="Navigation principale">
+          <a href="produits.html" aria-current="page">Les bières</a
+          ><a href="service.html">La brasserie</a><a href="commandes.html">Commander</a
+          ><a href="contact.html">Contact</a><a href="FAQ.html">FAQ</a><a href="Avis.html">Avis</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-head wrap">
+        <p class="eyebrow">La carte · Auzem’Beers &amp; Sons</p>
+        <h1>À chacun son caractère.</h1>
+        <p class="intro">
+          Huit bières. Les notes déjà connues sont reprises ici. Quand une information manque, elle
+          est marquée comme telle&nbsp;: rien n’est inventé à la place.
+        </p>
+        <p class="note">
+          Tarif publié&nbsp;: 3,50&nbsp;€ l’unité, 15&nbsp;€ le pack de six. Ce n’est pas un stock
+          en temps réel. Le brasseur confirme le prix, le format et la disponibilité.
+        </p>
+      </section>
+      <section class="section wrap" aria-labelledby="carte-titre">
+        <h2 id="carte-titre">Les huit références</h2>
+        <div class="catalogue">
+          <article class="beer" id="citrik">
+            <div class="beer-visual">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="images/citrik-480.avif 480w, images/citrik-800.avif 800w"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <source
+                  type="image/webp"
+                  srcset="images/citrik-480.webp 480w, images/citrik-800.webp 800w"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <img
+                  src="images/citrik-800.jpg"
+                  alt="Bouteilles de Citri’K et un verre de bière blonde. L’étiquette indique 33 cl et 5,5 % vol."
+                  width="800"
+                  height="672"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+
+            <div class="beer-copy">
+              <h3>Citri’K</h3>
+              <p class="meta">Kveik IPA · 5,5 % vol. · 33 cl sur la bouteille photographiée</p>
+              <p>IPA fruitée aux agrumes, à l’amertume équilibrée.</p>
+              <p>
+                Une Kveik IPA au profil fruité, portée par les notes d’agrumes. Son amertume
+                équilibrée accompagne ce caractère frais et expressif.
+              </p>
+              <p class="price">3,50 € l’unité · 15 € les six</p>
+              <p class="placeholder">
+                <span class="placeholder-label">À compléter</span> Accord mets et numéro du brassin
+                en cours : pas encore publiés par le brasseur.
+              </p>
+              <a class="text-link" href="commandes.html?demande=Citri%E2%80%99K">Se renseigner</a>
+            </div>
+          </article>
+          <article class="beer" id="carmes-derik">
+            <div class="beer-visual">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="
+                    images/carmes-derik-480.avif   480w,
+                    images/carmes-derik-800.avif   800w,
+                    images/carmes-derik-1200.avif 1200w
+                  "
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/carmes-derik-480.webp   480w,
+                    images/carmes-derik-800.webp   800w,
+                    images/carmes-derik-1200.webp 1200w
+                  "
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <img
+                  src="images/carmes-derik-1200.jpg"
+                  alt="Bouteille de Carmes Deri’k à l’étiquette jaune, à côté d’un gobelet aux armes de la brasserie."
+                  width="1200"
+                  height="1594"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+
+            <div class="beer-copy">
+              <h3>Carmes Deri’k</h3>
+              <p class="meta">Triple, d’après l’étiquette photographiée · 7,4 % vol.</p>
+              <p>Notes de fruits secs et d’épices douces.</p>
+              <p>
+                Des notes de fruits secs et d’épices douces dessinent le profil. Le degré indiqué
+                ici est celui déjà publié sur le site ; faites-le confirmer pour le brassin du
+                moment.
+              </p>
+              <p class="price">3,50 € l’unité · 15 € les six</p>
+              <p class="placeholder">
+                <span class="placeholder-label">À compléter</span> Accord mets et numéro du brassin
+                en cours : pas encore publiés par le brasseur.
+              </p>
+              <a class="text-link" href="commandes.html?demande=Carmes%20Deri%E2%80%99k"
+                >Se renseigner</a
+              >
+            </div>
+          </article>
+          <article class="beer" id="chti-landais">
+            <div class="beer-visual">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="
+                    images/chti-etiquette-640.avif   640w,
+                    images/chti-etiquette-960.avif   960w,
+                    images/chti-etiquette-1400.avif 1400w
+                  "
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/chti-etiquette-640.webp   640w,
+                    images/chti-etiquette-960.webp   960w,
+                    images/chti-etiquette-1400.webp 1400w
+                  "
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <img
+                  src="images/chti-etiquette-1400.jpg"
+                  alt="Étiquette Ch’ti Landais indiquant 33 cl et 5,8 % vol."
+                  width="1400"
+                  height="933"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <figure class="beer-extra">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="
+                    images/chti-landais-640.avif   640w,
+                    images/chti-landais-960.avif   960w,
+                    images/chti-landais-1400.avif 1400w
+                  "
+                  sizes="(min-width: 800px) 40vw, 100vw"
+                />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/chti-landais-640.webp   640w,
+                    images/chti-landais-960.webp   960w,
+                    images/chti-landais-1400.webp 1400w
+                  "
+                  sizes="(min-width: 800px) 40vw, 100vw"
+                />
+                <img
+                  src="images/chti-landais-1400.jpg"
+                  alt="Autre photo de Ch’ti Landais."
+                  width="1400"
+                  height="1867"
+                  sizes="(min-width: 800px) 40vw, 100vw"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption>Autre photo</figcaption>
+            </figure>
+            <div class="beer-copy">
+              <h3>Ch’ti Landais</h3>
+
+              <p>
+                Deux photos sont au catalogue. Le profil du brassin en cours est à confirmer avec
+                Éric.
+              </p>
+              <p>
+                L’étiquette archivée, lot #20, indique 33 cl et 5,8 % vol. Elle a été brassée le 18
+                octobre 2020 et embouteillée le 17 novembre 2020, avec une DLUO au 17 novembre 2022.
+                Ces mentions décrivent cette étiquette, pas le brassin actuel.
+              </p>
+              <p class="price">3,50 € l’unité · 15 € les six</p>
+              <p class="placeholder">
+                <span class="placeholder-label">À compléter</span> Style, dégustation et numéro du
+                brassin en cours : à compléter par le brasseur.
+              </p>
+              <a class="text-link" href="commandes.html?demande=Ch%E2%80%99ti%20Landais"
+                >Se renseigner</a
+              >
+            </div>
+          </article>
+          <article class="beer" id="harvest-sauvage">
+            <div class="beer-visual">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="
+                    images/harvest-sauvage-480.avif 480w,
+                    images/harvest-sauvage-800.avif 800w
+                  "
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/harvest-sauvage-480.webp 480w,
+                    images/harvest-sauvage-800.webp 800w
+                  "
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <img
+                  src="images/harvest-sauvage-800.jpg"
+                  alt="Bouteille Harvest sauvage et un verre de bière ambrée, devant le matériel de la brasserie."
+                  width="800"
+                  height="1512"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+
+            <div class="beer-copy">
+              <h3>Harvest sauvage</h3>
+              <p class="meta">
+                Bière ambrée, d’après l’étiquette photographiée · 5,8 % vol. sur l’étiquette
+                photographiée
+              </p>
+              <p>
+                La bouteille photographiée se présente comme une ambrée, à boire fraîche entre 6 et
+                8 °C.
+              </p>
+              <p>
+                Ces indications sont lues sur la photo du dépôt. Le brasseur confirme le profil et
+                la disponibilité du brassin en cours.
+              </p>
+              <p class="price">3,50 € l’unité · 15 € les six</p>
+              <p class="placeholder">
+                <span class="placeholder-label">À compléter</span> Accord mets et numéro du brassin
+                en cours : pas encore publiés par le brasseur.
+              </p>
+              <a class="text-link" href="commandes.html?demande=Harvest%20sauvage">Se renseigner</a>
+            </div>
+          </article>
+          <article class="beer" id="lou-bruc">
+            <div class="beer-visual">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="
+                    images/lou-bruc-480.avif   480w,
+                    images/lou-bruc-800.avif   800w,
+                    images/lou-bruc-1200.avif 1200w
+                  "
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/lou-bruc-480.webp   480w,
+                    images/lou-bruc-800.webp   800w,
+                    images/lou-bruc-1200.webp 1200w
+                  "
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <img
+                  src="images/lou-bruc-1200.jpg"
+                  alt="Bouteille à bouchon mécanique étiquetée Lou Bruc, dans la brasserie."
+                  width="1200"
+                  height="3200"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+
+            <div class="beer-copy">
+              <h3>Lou Bruc</h3>
+
+              <p>
+                Découvrez cette référence avec Éric : la recette et le degré du brassin en cours ne
+                sont pas publiés ici.
+              </p>
+              <p>La photo montre la bouteille à bouchon mécanique étiquetée Lou Bruc.</p>
+              <p class="price">3,50 € l’unité · 15 € les six</p>
+              <p class="placeholder">
+                <span class="placeholder-label">À compléter</span> Style, degré, accord mets et
+                numéro de brassin : à compléter par le brasseur.
+              </p>
+              <a class="text-link" href="commandes.html?demande=Lou%20Bruc">Se renseigner</a>
+            </div>
+          </article>
+          <article class="beer" id="porterik">
+            <div class="beer-visual">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="images/porterik-480.avif 480w, images/porterik-720.avif 720w"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <source
+                  type="image/webp"
+                  srcset="images/porterik-480.webp 480w, images/porterik-720.webp 720w"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                />
+                <img
+                  src="images/porterik-720.jpg"
+                  alt="Bouteille de Porterik et un verre de bière très brune."
+                  width="720"
+                  height="960"
+                  sizes="(min-width: 800px) 46vw, 100vw"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+
+            <div class="beer-copy">
+              <h3>Porterik</h3>
+
+              <p>Profil, format et disponibilité sont à préciser avec le brasseur.</p>
+              <p>La photo montre la bouteille et un verre de bière très brune.</p>
+              <p class="price">3,50 € l’unité · 15 € les six</p>
+              <p class="placeholder">
+                <span class="placeholder-label">À compléter</span> Style, degré, accord mets et
+                numéro de brassin : à compléter par le brasseur.
+              </p>
+              <a class="text-link" href="commandes.html?demande=Porterik">Se renseigner</a>
+            </div>
+          </article>
+          <article class="beer" id="spicy-machine">
+            <div class="beer-visual is-missing"><p>Photo à venir</p></div>
+
+            <div class="beer-copy">
+              <h3>Spicy Machine</h3>
+              <p class="meta">Stout au piment · 9,9 % vol.</p>
+              <p>Notes de cacao et piment d’Espelette.</p>
+              <p>
+                Un stout qui associe le cacao au piment d’Espelette. Aucune photo de la bouteille
+                n’est encore au catalogue : l’image de houblon du site n’est pas cette bière.
+              </p>
+              <p class="price">3,50 € l’unité · 15 € les six</p>
+              <p class="placeholder">
+                <span class="placeholder-label">À compléter</span> Photo de la bouteille, accord
+                mets et numéro de brassin : à fournir par le brasseur.
+              </p>
+              <a class="text-link" href="commandes.html?demande=Spicy%20Machine">Se renseigner</a>
+            </div>
+          </article>
+          <article class="beer" id="whitik">
+            <div class="beer-visual is-missing"><p>Photo à venir</p></div>
+
+            <div class="beer-copy">
+              <h3>Whiti’k</h3>
+              <p class="meta">Blanche · 6,9 % vol.</p>
+              <p>
+                La bière blanche de la gamme. Les arômes détaillés restent à préciser avec Éric.
+              </p>
+              <p>
+                Aucune photo de la bouteille n’est encore au catalogue. Les photos de brassage ne
+                montrent pas Whiti’k.
+              </p>
+              <p class="price">3,50 € l’unité · 15 € les six</p>
+              <p class="placeholder">
+                <span class="placeholder-label">À compléter</span> Photo de la bouteille, notes de
+                dégustation, accord mets et numéro de brassin : à compléter par le brasseur.
+              </p>
+              <a class="text-link" href="commandes.html?demande=Whiti%E2%80%99k">Se renseigner</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="index.html">Auzem’Beers &amp; Sons</a>
+          <address>551 Route de Cap de Lelane<br />40260 Taller, Landes</address>
+        </div>
+        <nav class="footer-links" aria-label="Pied de page">
+          <a href="index.html">Accueil</a>
+          <a href="produits.html">Les bières</a><a href="service.html">La brasserie</a
+          ><a href="commandes.html">Commander</a><a href="contact.html">Contact</a
+          ><a href="FAQ.html">FAQ</a><a href="Avis.html">Avis</a>
+          <a href="compte.html">Espace client</a>
+          <a href="mentions.html">Mentions légales</a>
+          <a
+            href="https://www.instagram.com/ericauzemery/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram<span class="sr-only"> (nouvelle fenêtre)</span></a
+          >
+        </nav>
+      </div>
+      <div class="wrap">
+        <p class="legal">
+          © 2026 Auzem’Beers &amp; Sons. L’abus d’alcool est dangereux pour la santé. À consommer
+          avec modération. Vente interdite aux moins de 18&nbsp;ans.
+          <a href="mentions.html">Mentions à faire relire</a>.
+        </p>
+      </div>
+    </footer>
+    <dialog class="age-gate" id="age-gate" aria-labelledby="age-title">
+      <p class="eyebrow">Auzem’Beers &amp; Sons</p>
+      <h2 id="age-title">Vous avez 18&nbsp;ans ou plus&nbsp;?</h2>
+      <p>
+        Ce site présente des bières. En France, la vente d’alcool est interdite aux moins de
+        18&nbsp;ans.
+      </p>
+      <div class="age-actions">
+        <button class="button" type="button" data-age-yes>Oui, j’ai 18&nbsp;ans ou plus</button>
+        <a href="https://www.google.com/">Non, quitter le site</a>
+      </div>
+    </dialog>
+    <script type="module" src="js/site.js"></script>
+  </body>
+</html>
