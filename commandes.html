@@ -1,85 +1,276 @@
 <!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Commander — Auzem’Beers &amp; Sons</title>
-  <meta name="description" content="Envoyez votre demande de bières ou de location de tireuse par formulaire. Le brasseur confirmera les disponibilités et le retrait.">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="home.css?v=4">
-  <script src="site.js?v=4" defer></script>
-  <script src="home.js?v=4" defer></script>
-  <style>
-    .enquiry-form { max-width:850px; }
-    .enquiry-form fieldset { margin:30px 0; padding:24px; border:1px solid var(--line); min-width:0; }
-    .enquiry-form legend { padding:0 10px; font:26px Georgia,serif; }
-    .enquiry-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; }
-    .enquiry-form input:not([type=checkbox]) { display:block; width:100%; padding:14px; background:transparent; color:var(--ink); border:1px solid var(--ink); border-radius:0; }
-    .enquiry-form .acknowledgement { display:flex; align-items:flex-start; gap:12px; font-size:14px; line-height:1.6; }
-    .enquiry-form input[type=checkbox] { width:20px; height:20px; flex:0 0 20px; margin-top:3px; }
-    .enquiry-form .honeypot { display:none!important; }
-    @media(max-width:600px) { .enquiry-fields { grid-template-columns:1fr; } .enquiry-form fieldset { padding:18px; } }
-  </style>
-  <script defer>
-    document.addEventListener('DOMContentLoaded',()=>{
-      const select=document.querySelector('#request');
-      const selected=new URLSearchParams(location.search).get('demande');
-      if(selected&&Array.from(select.options).some(option=>option.value===selected))select.value=selected;
-    });
-  </script>
-</head>
-<body>
-  <a class="skip" href="#main">Passer au contenu</a>
-  <header><a href="index.html">Accueil</a> · <a href="produits.html">Les bières</a></header>
-  <main id="main">
-    <section class="page-head wrap">
-      <p class="eyebrow">En direct avec la brasserie</p>
-      <h1>Parlons de votre<br>prochain <em>brassin.</em></h1>
-      <p class="intro">Remplissez le formulaire pour envoyer votre demande par e-mail. Aucun compte Instagram n’est nécessaire.</p>
-    </section>
-    <section class="wrap section narrow" aria-labelledby="form-title">
-      <h2 id="form-title">Envoyer une demande</h2>
-      <p>Tarif des bières : 3,50 € l’unité ou 15 € le pack de six.</p>
-      <p class="note">Il s’agit d’une demande, pas d’une commande confirmée. Aucun paiement n’est effectué ici. La brasserie confirmera les disponibilités, les conditions et le retrait par e-mail.</p>
-      <p class="muted">Les champs marqués d’un astérisque (*) sont obligatoires.</p>
-      <form class="enquiry-form" action="https://formsubmit.co/auzemerylucas@gmail.com" method="POST" accept-charset="UTF-8" aria-describedby="data-notice">
-        <input type="hidden" name="_subject" value="Nouvelle demande — Auzem’Beers & Sons">
-        <input type="hidden" name="_template" value="table">
-        <input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <fieldset>
-          <legend>Vos coordonnées</legend>
-          <label for="customer-name">Nom complet *</label>
-          <input id="customer-name" name="name" type="text" autocomplete="name" required maxlength="120">
-          <div class="enquiry-fields">
-            <div><label for="customer-email">Adresse e-mail *</label><input id="customer-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
-            <div><label for="customer-phone">Téléphone (facultatif)</label><input id="customer-phone" name="telephone" type="tel" autocomplete="tel" maxlength="40"></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Commander — Auzem’Beers &amp; Sons</title>
+    <meta
+      name="description"
+      content="Envoyez une demande de bières ou de location de tireuse. Aucun paiement en ligne : la brasserie confirme par e-mail."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#1b332b" />
+    <link rel="canonical" href="https://auzeml.github.io/BEEEER/commandes.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Auzem’Beers &amp; Sons" />
+    <meta property="og:title" content="Commander — Auzem’Beers &amp; Sons" />
+    <meta
+      property="og:description"
+      content="Envoyez une demande de bières ou de location de tireuse. Aucun paiement en ligne : la brasserie confirme par e-mail."
+    />
+    <meta property="og:url" content="https://auzeml.github.io/BEEEER/commandes.html" />
+    <meta property="og:image" content="https://auzeml.github.io/BEEEER/images/brassin-960.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Commander — Auzem’Beers &amp; Sons" />
+    <meta
+      name="twitter:description"
+      content="Envoyez une demande de bières ou de location de tireuse. Aucun paiement en ligne : la brasserie confirme par e-mail."
+    />
+    <meta name="twitter:image" content="https://auzeml.github.io/BEEEER/images/brassin-960.jpg" />
+    <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="icons/favicon-16.png" type="image/png" sizes="16x16" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link
+      rel="preload"
+      href="fonts/source-sans-3-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/fraunces-latin-600-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/site.css" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Aller au contenu</a>
+    <header class="site-header">
+      <p class="ribbon">Brasserie artisanale · Taller · 18&nbsp;ans et plus</p>
+      <div class="bar wrap">
+        <a class="brand" href="index.html">
+          <picture>
+            <source srcset="images/logo-128.webp" type="image/webp" />
+            <img src="images/logo-128.png" alt="" width="128" height="128" />
+          </picture>
+          <span>Auzem’Beers &amp; Sons</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
+          Menu
+        </button>
+        <nav id="navigation" class="nav-links" aria-label="Navigation principale">
+          <a href="produits.html">Les bières</a><a href="service.html">La brasserie</a
+          ><a href="commandes.html" aria-current="page">Commander</a
+          ><a href="contact.html">Contact</a><a href="FAQ.html">FAQ</a><a href="Avis.html">Avis</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-head wrap">
+        <p class="eyebrow">En direct avec la brasserie</p>
+        <h1>Parlons de votre prochain brassin.</h1>
+        <p class="intro">
+          Le formulaire envoie une demande par e-mail. Ce n’est pas une commande confirmée, et aucun
+          paiement n’est demandé ici.
+        </p>
+      </section>
+      <section class="wrap section narrow" aria-labelledby="form-titre">
+        <h2 id="form-titre">Envoyer une demande</h2>
+        <p>Tarif des bières&nbsp;: 3,50&nbsp;€ l’unité ou 15&nbsp;€ le pack de six.</p>
+        <p class="note">
+          La brasserie confirmera les disponibilités, les conditions et le retrait par e-mail. Ne
+          saisissez pas de données bancaires.
+        </p>
+        <p class="muted">Les champs marqués d’un astérisque sont obligatoires.</p>
+        <form
+          class="enquiry-form"
+          action="https://formsubmit.co/auzemerylucas@gmail.com"
+          method="post"
+          accept-charset="UTF-8"
+          aria-describedby="data-notice"
+        >
+          <input type="hidden" name="_subject" value="Nouvelle demande — Auzem’Beers &amp; Sons" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_next" value="https://auzeml.github.io/BEEEER/merci.html" />
+          <div class="hp" aria-hidden="true">
+            <label for="company">Société</label>
+            <input id="company" name="_honey" type="text" tabindex="-1" autocomplete="off" />
           </div>
-        </fieldset>
-        <fieldset>
-          <legend>Votre demande</legend>
-          <label for="request">Bière ou service *</label>
-          <select id="request" name="produit_ou_service" required>
-            <option value="">Choisir une bière ou un service</option>
-            <option>Citri’K</option><option>Carmes Deri’k</option><option>Ch’ti Landais</option><option>Harvest sauvage</option><option>Lou Bruc</option><option>Porterik</option><option>Spicy Machine</option><option>Whiti’k</option><option>Une location de tireuse</option><option>Une autre demande</option>
-          </select>
-          <div class="enquiry-fields">
-            <div><label for="format">Format *</label><select id="format" name="format" required><option value="">Choisir un format</option><option value="Unité — 3,50 EUR">À l’unité — 3,50 €</option><option value="Pack de six — 15 EUR">Pack de six — 15 €</option><option value="Service ou demande à préciser">Service / autre demande</option></select></div>
-            <div><label for="quantity">Nombre d’unités ou de packs *</label><input id="quantity" name="quantite" type="number" min="1" max="1000" step="1" value="1" required aria-describedby="quantity-help"></div>
-          </div>
-          <p id="quantity-help" class="muted">Indiquez le nombre correspondant au format choisi. Pour une location ou plusieurs références, précisez votre besoin dans le message.</p>
-          <label for="preferred-date">Date de retrait ou d’événement souhaitée (facultatif)</label>
-          <input id="preferred-date" name="date_souhaitee" type="date">
-          <label for="message">Message et précisions *</label>
-          <textarea id="message" name="message" rows="6" maxlength="5000" required placeholder="Précisez les quantités par bière, vos questions ou les détails de votre événement."></textarea>
-        </fieldset>
-        <p id="data-notice" class="muted">Les informations saisies seront transmises via FormSubmit à auzemerylucas@gmail.com pour traiter votre demande et vous répondre. Ne saisissez pas de données bancaires ou sensibles. FormSubmit indique conserver les soumissions pendant 30 jours. <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">Confidentialité du prestataire ↗</a></p>
-        <label class="acknowledgement" for="acknowledge"><input id="acknowledge" name="information_transmission" type="checkbox" value="Transmission à la brasserie via FormSubmit comprise" required><span>J’ai compris que mes informations seront transmises à la brasserie via FormSubmit pour le traitement de ma demande. *</span></label>
-        <button class="button" type="submit">Envoyer ma demande ↗</button>
-        <p class="muted">Vous serez redirigé vers FormSubmit pour la vérification anti-spam et le résultat de l’envoi. La réception de la demande ne vaut pas confirmation de commande.</p>
-      </form>
-      <p>Pour préparer votre venue : <a href="service.html">adresse et dégustations</a>.</p>
-    </section>
-  </main>
-  <footer><a href="service.html">Services</a> · <a href="FAQ.html">FAQ</a></footer>
-</body>
+          <fieldset>
+            <legend>Vos coordonnées</legend>
+            <label for="customer-name">Nom complet *</label>
+            <input
+              id="customer-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+              maxlength="120"
+            />
+            <div class="fields">
+              <div>
+                <label for="customer-email">Adresse e-mail *</label>
+                <input
+                  id="customer-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  maxlength="254"
+                />
+              </div>
+              <div>
+                <label for="customer-phone">Téléphone, facultatif</label>
+                <input
+                  id="customer-phone"
+                  name="telephone"
+                  type="tel"
+                  autocomplete="tel"
+                  maxlength="40"
+                />
+              </div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Votre demande</legend>
+            <label for="request">Bière ou service *</label>
+            <select id="request" name="produit_ou_service" required>
+              <option value="">Choisir une bière ou un service</option>
+              <option>Citri’K</option>
+              <option>Carmes Deri’k</option>
+              <option>Ch’ti Landais</option>
+              <option>Harvest sauvage</option>
+              <option>Lou Bruc</option>
+              <option>Porterik</option>
+              <option>Spicy Machine</option>
+              <option>Whiti’k</option>
+              <option>Une location de tireuse</option>
+              <option>Une autre demande</option>
+            </select>
+            <div class="fields">
+              <div>
+                <label for="format">Format *</label>
+                <select id="format" name="format" required>
+                  <option value="">Choisir un format</option>
+                  <option value="Unité — 3,50 EUR">À l’unité — 3,50&nbsp;€</option>
+                  <option value="Pack de six — 15 EUR">Pack de six — 15&nbsp;€</option>
+                  <option value="Service ou demande à préciser">Service ou autre demande</option>
+                </select>
+              </div>
+              <div>
+                <label for="quantity">Nombre d’unités ou de packs *</label>
+                <input
+                  id="quantity"
+                  name="quantite"
+                  type="number"
+                  min="1"
+                  max="1000"
+                  step="1"
+                  value="1"
+                  required
+                  aria-describedby="quantity-help"
+                />
+              </div>
+            </div>
+            <p id="quantity-help" class="muted">
+              Indiquez le nombre correspondant au format choisi. Pour une location ou plusieurs
+              références, précisez le besoin dans le message.
+            </p>
+            <label for="preferred-date">Date de retrait ou d’événement souhaitée, facultatif</label>
+            <input id="preferred-date" name="date_souhaitee" type="date" />
+            <label for="message">Message *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              maxlength="5000"
+              required
+              placeholder="Quantités par bière, questions, ou détails de l’événement."
+            ></textarea>
+          </fieldset>
+          <p id="data-notice" class="muted">
+            Les informations saisies sont transmises via FormSubmit à auzemerylucas@gmail.com, pour
+            traiter la demande et y répondre. FormSubmit indique conserver les soumissions
+            30&nbsp;jours&nbsp;: ce délai est à vérifier auprès du prestataire.
+            <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer"
+              >Confidentialité du prestataire<span class="sr-only"> (nouvelle fenêtre)</span></a
+            >
+          </p>
+          <label class="acknowledgement">
+            <input
+              id="acknowledge"
+              name="information_transmission"
+              type="checkbox"
+              value="Transmission à la brasserie via FormSubmit comprise"
+              required
+            />
+            <span
+              >J’ai compris que mes informations seront transmises à la brasserie via FormSubmit.
+              *</span
+            >
+          </label>
+          <button class="button" type="submit">Envoyer ma demande</button>
+          <p class="muted">
+            FormSubmit peut afficher une vérification anti-spam avant l’envoi. La réception du
+            message ne confirme pas la commande.
+          </p>
+        </form>
+        <p>
+          Pour préparer votre venue&nbsp;: <a href="service.html">adresse et dégustations</a> ·
+          <a href="contact.html">contact</a>.
+        </p>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="index.html">Auzem’Beers &amp; Sons</a>
+          <address>551 Route de Cap de Lelane<br />40260 Taller, Landes</address>
+        </div>
+        <nav class="footer-links" aria-label="Pied de page">
+          <a href="index.html">Accueil</a>
+          <a href="produits.html">Les bières</a><a href="service.html">La brasserie</a
+          ><a href="commandes.html">Commander</a><a href="contact.html">Contact</a
+          ><a href="FAQ.html">FAQ</a><a href="Avis.html">Avis</a>
+          <a href="compte.html">Espace client</a>
+          <a href="mentions.html">Mentions légales</a>
+          <a
+            href="https://www.instagram.com/ericauzemery/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram<span class="sr-only"> (nouvelle fenêtre)</span></a
+          >
+        </nav>
+      </div>
+      <div class="wrap">
+        <p class="legal">
+          © 2026 Auzem’Beers &amp; Sons. L’abus d’alcool est dangereux pour la santé. À consommer
+          avec modération. Vente interdite aux moins de 18&nbsp;ans.
+          <a href="mentions.html">Mentions à faire relire</a>.
+        </p>
+      </div>
+    </footer>
+    <dialog class="age-gate" id="age-gate" aria-labelledby="age-title">
+      <p class="eyebrow">Auzem’Beers &amp; Sons</p>
+      <h2 id="age-title">Vous avez 18&nbsp;ans ou plus&nbsp;?</h2>
+      <p>
+        Ce site présente des bières. En France, la vente d’alcool est interdite aux moins de
+        18&nbsp;ans.
+      </p>
+      <div class="age-actions">
+        <button class="button" type="button" data-age-yes>Oui, j’ai 18&nbsp;ans ou plus</button>
+        <a href="https://www.google.com/">Non, quitter le site</a>
+      </div>
+    </dialog>
+    <script type="module" src="js/site.js"></script>
+  </body>
 </html>

@@ -1,0 +1,104 @@
+{
+  "terrasse": {
+    "widths": [
+      640,
+      960,
+      1280
+    ],
+    "width": 1280,
+    "height": 1700
+  },
+  "bar": {
+    "widths": [
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 960
+  },
+  "brassin": {
+    "widths": [
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 960
+  },
+  "houblon": {
+    "widths": [
+      480,
+      640
+    ],
+    "width": 640,
+    "height": 640
+  },
+  "citrik": {
+    "widths": [
+      480,
+      800
+    ],
+    "width": 800,
+    "height": 672
+  },
+  "carmes-derik": {
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "width": 1200,
+    "height": 1594
+  },
+  "chti-etiquette": {
+    "widths": [
+      640,
+      960,
+      1400
+    ],
+    "width": 1400,
+    "height": 933
+  },
+  "chti-landais": {
+    "widths": [
+      640,
+      960,
+      1400
+    ],
+    "width": 1400,
+    "height": 1867
+  },
+  "harvest-sauvage": {
+    "widths": [
+      480,
+      800
+    ],
+    "width": 800,
+    "height": 1512
+  },
+  "lou-bruc": {
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "width": 1200,
+    "height": 3200
+  },
+  "porterik": {
+    "widths": [
+      480,
+      720
+    ],
+    "width": 720,
+    "height": 960
+  },
+  "logo": {
+    "widths": [
+      128,
+      256,
+      512
+    ],
+    "width": 640,
+    "height": 640
+  }
+}
