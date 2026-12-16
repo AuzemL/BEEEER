@@ -243,7 +243,7 @@ function schemaBlock() {
   return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
 }
 
-function documentFor(page, body, css) {
+function documentFor(page, body) {
   const canonical = page.canonical || `${site}/${page.file}`;
   const robots = page.robots || 'index,follow';
   const image = `${site}/${page.image}`;
@@ -273,7 +273,7 @@ function documentFor(page, body, css) {
   <link rel="icon" href="icons/favicon-16.png" type="image/png" sizes="16x16">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <style>${css}</style>
+  <link rel="stylesheet" href="css/site.css">
   <script>document.documentElement.classList.add("js")</script>
   ${page.schema ? schemaBlock() : ''}
 </head>
@@ -343,14 +343,10 @@ async function emit(relative, contents) {
 }
 
 const prettierOptions = { parser: 'html', printWidth: 100, singleQuote: true };
-const css = (await readFile(path.join(root, 'src/css/site.css'), 'utf8')).replaceAll(
-  '../fonts/',
-  'fonts/',
-);
 
 for (const page of pages) {
   const raw = await readFile(path.join(root, 'src/content', page.file), 'utf8');
-  const html = documentFor(page, expand(raw.trim()), css);
+  const html = documentFor(page, expand(raw.trim()));
   const formatted = await prettier.format(html, prettierOptions);
   await emit(page.file, formatted);
 }
